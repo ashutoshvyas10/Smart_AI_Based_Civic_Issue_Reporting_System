@@ -1,0 +1,44 @@
+services:
+  - type: web
+    name: civicpulse-ml-service
+    runtime: docker
+    rootDir: ml-service
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: ML_PORT
+        value: "8000"
+      - key: ML_LOG_LEVEL
+        value: info
+      - key: IMAGE_CONFIDENCE_THRESHOLD
+        value: "0.65"
+      - key: TEXT_CONFIDENCE_THRESHOLD
+        value: "0.60"
+
+  - type: web
+    name: civicpulse-backend
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "5000"
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_ACCESS_SECRET
+        sync: false
+      - key: JWT_REFRESH_SECRET
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: ML_SERVICE_URL
+        sync: false

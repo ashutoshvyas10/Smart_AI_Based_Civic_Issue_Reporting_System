@@ -1,0 +1,73 @@
+{
+  "dataset_dir": "C:\\Users\\ashut\\.gemini\\antigravity\\scratch\\civic-issue-platform\\ml-service\\datasets\\raw\\civic_issues_roboflow",
+  "total_images": 462,
+  "split_counts": {
+    "test": 19,
+    "train": 404,
+    "valid": 39
+  },
+  "class_counts": {
+    "broken streetlights": 127,
+    "garbage": 115,
+    "potholes": 119,
+    "water pipe leakage": 101
+  },
+  "split_class_counts": {
+    "test": {
+      "broken streetlights": 2,
+      "garbage": 7,
+      "potholes": 5,
+      "water pipe leakage": 5
+    },
+    "train": {
+      "broken streetlights": 116,
+      "garbage": 96,
+      "potholes": 105,
+      "water pipe leakage": 87
+    },
+    "valid": {
+      "broken streetlights": 9,
+      "garbage": 12,
+      "potholes": 9,
+      "water pipe leakage": 9
+    }
+  },
+  "extensions": {
+    ".jpg": 462
+  },
+  "color_modes": {
+    "RGB": 462
+  },
+  "dimensions": {
+    "224x224": 462
+  },
+  "corrupt_images_count": 0,
+  "corrupt_images": [],
+  "exact_md5_duplicate_groups_count": 2,
+  "exact_md5_duplicate_groups": [
+    [
+      "train/broken streetlights/Street-Light-Pole-Damaged-Solar-Panel_jpg.rf.6727dd4130caad07c90742e57ef79d60.jpg",
+      "train/broken streetlights/Street-Light-Pole-Damaged-Solar-Panel_jpg.rf.88017ec85cf4aeb17424a18f98a337f4.jpg"
+    ],
+    [
+      "train/water pipe leakage/Leaking-Water-Road-Stock-Video-Footage_jpg.rf.20ebf61b1e8d6df6d8590c5c563bc74d.jpg",
+      "train/water pipe leakage/Leaking-Water-Road-Stock-Video-Footage_jpg.rf.8ad93762a183f6ee4247655174b13230.jpg"
+    ]
+  ],
+  "exact_dhash_duplicate_groups_count": 95,
+  "near_duplicate_pairs_hamming_1_to_6_count": 65,
+  "cross_split_near_duplicate_pairs_count": 0,
+  "unique_roboflow_source_groups_total": 193,
+  "unique_roboflow_source_groups_by_class": {
+    "broken streetlights": 50,
+    "garbage": 51,
+    "potholes": 49,
+    "water pipe leakage": 43
+  },
+  "cross_split_base_name_overlaps_count": 0,
+  "recommendations": [
+    "Original test split has only 19 images (only 2 for broken streetlights), which is too small for reliable evaluation.",
+    "Dataset contains augmented Roboflow siblings sharing source base names and identical/near-identical perceptual hashes.",
+    "Phase 2 must group images by source cluster (MD5, dHash <= 6, and Roboflow base name) BEFORE performing a stratified 70/15/15 split so zero augmented siblings leak across train/val/test."
+  ]
+}

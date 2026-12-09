@@ -1,0 +1,166 @@
+{
+  "class_names": [
+    "Garbage",
+    "Pothole",
+    "Streetlight Damage",
+    "Water Leakage"
+  ],
+  "full_test_evaluation": {
+    "num_samples": 75,
+    "accuracy": 0.8133,
+    "macro_precision": 0.8026,
+    "macro_recall": 0.8055,
+    "macro_f1": 0.8,
+    "weighted_precision": 0.8101,
+    "weighted_recall": 0.8133,
+    "weighted_f1": 0.8076,
+    "per_class": {
+      "Garbage": {
+        "precision": 0.85,
+        "recall": 0.8947368421052632,
+        "f1-score": 0.8717948717948718,
+        "support": 19.0
+      },
+      "Pothole": {
+        "precision": 0.8260869565217391,
+        "recall": 1.0,
+        "f1-score": 0.9047619047619048,
+        "support": 19.0
+      },
+      "Streetlight Damage": {
+        "precision": 0.8421052631578947,
+        "recall": 0.7272727272727273,
+        "f1-score": 0.7804878048780488,
+        "support": 22.0
+      },
+      "Water Leakage": {
+        "precision": 0.6923076923076923,
+        "recall": 0.6,
+        "f1-score": 0.6428571428571429,
+        "support": 15.0
+      },
+      "accuracy": 0.8133333333333334,
+      "macro avg": {
+        "precision": 0.8026249779968315,
+        "recall": 0.8055023923444976,
+        "f1-score": 0.799975431072992,
+        "support": 75.0
+      },
+      "weighted avg": {
+        "precision": 0.8100877779733615,
+        "recall": 0.8133333333333334,
+        "f1-score": 0.807575568063373,
+        "support": 75.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        17,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        19,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        16,
+        3
+      ],
+      [
+        3,
+        0,
+        3,
+        9
+      ]
+    ]
+  },
+  "unique_group_test_evaluation": {
+    "num_samples": 29,
+    "accuracy": 0.7931,
+    "macro_precision": 0.7872,
+    "macro_recall": 0.7946,
+    "macro_f1": 0.789,
+    "weighted_precision": 0.7859,
+    "weighted_recall": 0.7931,
+    "weighted_f1": 0.7876,
+    "per_class": {
+      "Garbage": {
+        "precision": 0.8571428571428571,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8571428571428571,
+        "support": 7.0
+      },
+      "Pothole": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1-score": 0.9333333333333333,
+        "support": 7.0
+      },
+      "Streetlight Damage": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1-score": 0.75,
+        "support": 8.0
+      },
+      "Water Leakage": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.6153846153846154,
+        "support": 7.0
+      },
+      "accuracy": 0.7931034482758621,
+      "macro avg": {
+        "precision": 0.7872023809523809,
+        "recall": 0.7946428571428572,
+        "f1-score": 0.7889652014652014,
+        "support": 29.0
+      },
+      "weighted avg": {
+        "precision": 0.785919540229885,
+        "recall": 0.7931034482758621,
+        "f1-score": 0.7876215738284703,
+        "support": 29.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        6,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        4
+      ]
+    ]
+  },
+  "training_summary": {
+    "stage1_epochs_ran": 9,
+    "stage2_epochs_ran": 15,
+    "best_val_loss": 0.2717,
+    "best_val_accuracy": 0.8986,
+    "final_train_loss": 0.0014,
+    "final_train_accuracy": 1.0
+  }
+}

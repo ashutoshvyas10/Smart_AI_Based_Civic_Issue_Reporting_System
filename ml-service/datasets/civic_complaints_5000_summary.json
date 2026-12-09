@@ -1,0 +1,49 @@
+{
+  "total_records": 5000,
+  "unique_complaint_ids": 5000,
+  "unique_normalized_texts": 5000,
+  "rejected_exact_duplicates_during_generation": 0,
+  "rejected_near_duplicates_during_generation": 84,
+  "near_duplicate_jaccard_threshold": 0.72,
+  "category_distribution": {
+    "Garbage": 1250,
+    "Water Leakage": 1250,
+    "Streetlight Damage": 1250,
+    "Pothole": 1250
+  },
+  "priority_distribution": {
+    "High": 1560,
+    "Medium": 1840,
+    "Low": 1600
+  },
+  "severity_distribution": {
+    "Severe": 1560,
+    "Moderate": 1720,
+    "Minor": 1720
+  },
+  "urgency_distribution": {
+    "Medium": 2080,
+    "High": 1320,
+    "Low": 1600
+  },
+  "department_distribution": {
+    "Sanitation and Solid Waste Department": 1250,
+    "Water Supply Department": 1250,
+    "Electrical and Street Lighting Department": 1250,
+    "Roads and Public Works Department": 1250
+  },
+  "language_distribution": {
+    "en": 2336,
+    "hi": 1217,
+    "hinglish": 1447
+  },
+  "labeling_rules": {
+    "priority_derivation": "score = severity(Minor=1, Moderate=2, Severe=3) + urgency(Low=1, Medium=2, High=3); score>=5 -> High, 3..4 -> Medium, 2 -> Low",
+    "department_mapping": {
+      "Pothole": "Roads and Public Works Department",
+      "Garbage": "Sanitation and Solid Waste Department",
+      "Water Leakage": "Water Supply Department",
+      "Streetlight Damage": "Electrical and Street Lighting Department"
+    }
+  }
+}

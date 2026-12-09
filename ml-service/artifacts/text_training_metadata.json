@@ -1,0 +1,357 @@
+{
+  "dataset_path": "C:\\Users\\ashut\\.gemini\\antigravity\\scratch\\civic-issue-platform\\ml-service\\datasets\\civic_complaints_5000.csv",
+  "dataset_validation": {
+    "row_count": 5000,
+    "unique_ids": 5000,
+    "unique_normalized_texts": 5000,
+    "missing_values": 0
+  },
+  "near_duplicate_cosine_threshold": 0.85,
+  "near_duplicate_pairs_detected": 38,
+  "unique_clusters": 4962,
+  "split_counts": {
+    "train": 3495,
+    "val": 754,
+    "test": 751
+  },
+  "split_category_distribution": {
+    "train": {
+      "Garbage": 875,
+      "Pothole": 875,
+      "Water Leakage": 874,
+      "Streetlight Damage": 871
+    },
+    "val": {
+      "Streetlight Damage": 190,
+      "Pothole": 189,
+      "Water Leakage": 189,
+      "Garbage": 186
+    },
+    "test": {
+      "Garbage": 189,
+      "Streetlight Damage": 189,
+      "Water Leakage": 187,
+      "Pothole": 186
+    }
+  },
+  "split_priority_distribution": {
+    "train": {
+      "Medium": 1287,
+      "Low": 1120,
+      "High": 1088
+    },
+    "val": {
+      "Medium": 275,
+      "Low": 240,
+      "High": 239
+    },
+    "test": {
+      "Medium": 278,
+      "Low": 240,
+      "High": 233
+    }
+  },
+  "leakage_verification": {
+    "train_val_text_overlap": 0,
+    "train_test_text_overlap": 0,
+    "val_test_text_overlap": 0,
+    "train_val_cluster_overlap": 0,
+    "train_test_cluster_overlap": 0,
+    "val_test_cluster_overlap": 0
+  },
+  "category_tuning_trials": [
+    {
+      "C": 0.25,
+      "class_weight": null,
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 0.25,
+      "class_weight": null,
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 0.25,
+      "class_weight": "balanced",
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 0.25,
+      "class_weight": "balanced",
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 0.5,
+      "class_weight": null,
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 0.5,
+      "class_weight": null,
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 0.5,
+      "class_weight": "balanced",
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 0.5,
+      "class_weight": "balanced",
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 1.0,
+      "class_weight": null,
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 1.0,
+      "class_weight": null,
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 2.0,
+      "class_weight": null,
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 2.0,
+      "class_weight": null,
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 2.0,
+      "class_weight": "balanced",
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 2.0,
+      "class_weight": "balanced",
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 4.0,
+      "class_weight": null,
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 4.0,
+      "class_weight": null,
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 4.0,
+      "class_weight": "balanced",
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 4.0,
+      "class_weight": "balanced",
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    }
+  ],
+  "priority_tuning_trials": [
+    {
+      "C": 0.25,
+      "class_weight": null,
+      "min_df": 2,
+      "val_accuracy": 0.9973,
+      "val_macro_f1": 0.9974
+    },
+    {
+      "C": 0.25,
+      "class_weight": null,
+      "min_df": 3,
+      "val_accuracy": 0.9973,
+      "val_macro_f1": 0.9974
+    },
+    {
+      "C": 0.25,
+      "class_weight": "balanced",
+      "min_df": 2,
+      "val_accuracy": 0.9973,
+      "val_macro_f1": 0.9974
+    },
+    {
+      "C": 0.25,
+      "class_weight": "balanced",
+      "min_df": 3,
+      "val_accuracy": 0.9973,
+      "val_macro_f1": 0.9974
+    },
+    {
+      "C": 0.5,
+      "class_weight": null,
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 0.5,
+      "class_weight": null,
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 0.5,
+      "class_weight": "balanced",
+      "min_df": 2,
+      "val_accuracy": 0.9987,
+      "val_macro_f1": 0.9987
+    },
+    {
+      "C": 0.5,
+      "class_weight": "balanced",
+      "min_df": 3,
+      "val_accuracy": 0.9987,
+      "val_macro_f1": 0.9987
+    },
+    {
+      "C": 1.0,
+      "class_weight": null,
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 1.0,
+      "class_weight": null,
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 2.0,
+      "class_weight": null,
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 2.0,
+      "class_weight": null,
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 2.0,
+      "class_weight": "balanced",
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 2.0,
+      "class_weight": "balanced",
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 4.0,
+      "class_weight": null,
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 4.0,
+      "class_weight": null,
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 4.0,
+      "class_weight": "balanced",
+      "min_df": 2,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    },
+    {
+      "C": 4.0,
+      "class_weight": "balanced",
+      "min_df": 3,
+      "val_accuracy": 1.0,
+      "val_macro_f1": 1.0
+    }
+  ],
+  "category_labels": [
+    "Garbage",
+    "Pothole",
+    "Streetlight Damage",
+    "Water Leakage"
+  ],
+  "priority_labels": [
+    "Low",
+    "Medium",
+    "High"
+  ]
+}

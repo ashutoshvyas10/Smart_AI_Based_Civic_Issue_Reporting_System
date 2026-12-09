@@ -1,0 +1,163 @@
+{
+  "disclaimer": "Metrics below are measured on the held-out test split of our synthetic 5,000-record dataset and do not substitute for field evaluation on real municipal complaints.",
+  "category_classifier": {
+    "best_hyperparameters": {
+      "C": 0.25,
+      "class_weight": null,
+      "min_df": 2
+    },
+    "test_evaluation": {
+      "num_samples": 751,
+      "labels": [
+        "Garbage",
+        "Pothole",
+        "Streetlight Damage",
+        "Water Leakage"
+      ],
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_precision": 1.0,
+      "weighted_recall": 1.0,
+      "weighted_f1": 1.0,
+      "per_class": {
+        "Garbage": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 189.0
+        },
+        "Pothole": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 186.0
+        },
+        "Streetlight Damage": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 189.0
+        },
+        "Water Leakage": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 187.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 751.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 751.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          189,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          186,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          189,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          187
+        ]
+      ]
+    }
+  },
+  "priority_classifier": {
+    "best_hyperparameters": {
+      "C": 0.5,
+      "class_weight": null,
+      "min_df": 2
+    },
+    "test_evaluation": {
+      "num_samples": 751,
+      "labels": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_precision": 1.0,
+      "weighted_recall": 1.0,
+      "weighted_f1": 1.0,
+      "per_class": {
+        "Low": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 240.0
+        },
+        "Medium": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 278.0
+        },
+        "High": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 233.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 751.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 751.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          240,
+          0,
+          0
+        ],
+        [
+          0,
+          278,
+          0
+        ],
+        [
+          0,
+          0,
+          233
+        ]
+      ]
+    }
+  }
+}

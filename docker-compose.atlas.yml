@@ -1,0 +1,13 @@
+# Production override for connecting directly to MongoDB Atlas instead of the local mongodb container.
+# Usage: docker compose -f docker-compose.yml -f docker-compose.atlas.yml up -d --build
+services:
+  mongodb:
+    profiles:
+      - local-db-disabled
+
+  backend:
+    depends_on:
+      ml-service:
+        condition: service_healthy
+    environment:
+      MONGODB_URI: ${MONGODB_URI:?Set MongoDB Atlas MONGODB_URI in .env}
